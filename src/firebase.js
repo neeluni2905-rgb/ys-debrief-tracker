@@ -8,14 +8,14 @@ import { getDatabase } from "firebase/database"; // <-- if you're using Realtime
 // Your web app's Firebase configuration
 // For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
-  apiKey: "AIzaSyC2WxhxnV8mYwwyPQzdlK40KHmNVjvaSWY",
-  authDomain: "ys-debrief-tracker.firebaseapp.com",
-  databaseURL: "https://ys-debrief-tracker-default-rtdb.firebaseio.com",
-  projectId: "ys-debrief-tracker",
-  storageBucket: "ys-debrief-tracker.firebasestorage.app",
-  messagingSenderId: "871329204574",
-  appId: "1:871329204574:web:5560b88021732e4a4227cf",
-  measurementId: "G-6B16SCMT5M"
+  apiKey: "AIzaSyB-iJN4vJ3rGhgS49hoXSsu3YN36ALR-bY",
+  authDomain: "ys-debrief-tracker-7418a.firebaseapp.com",
+  databaseURL: "https://ys-debrief-tracker-7418a-default-rtdb.asia-southeast1.firebasedatabase.app",
+  projectId: "ys-debrief-tracker-7418a",
+  storageBucket: "ys-debrief-tracker-7418a.firebasestorage.app",
+  messagingSenderId: "1015082901466",
+  appId: "1:1015082901466:web:a079868e0a24e147372ae3",
+  measurementId: "G-TDZZBHH065"
 };
 
 // Initialize Firebase
